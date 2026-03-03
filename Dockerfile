@@ -16,3 +16,6 @@ COPY . .
 # 5. Default command when container starts
 CMD ["python", "train.py"]
 
+# Obviosly this is not a very stanadard Dockerfile
+# It will be better in future iterations as I learn further
+
